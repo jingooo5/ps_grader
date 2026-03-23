@@ -1,0 +1,30 @@
+{
+  "name": "cpg",
+  "version": "0.1.0",
+  "description": "C/C++ problem solving helper CLI",
+  "bin": {
+    "cpg": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "docs:build": "node dist/scripts/generate-site.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "c",
+    "cpp",
+    "competitive-programming"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^14.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
